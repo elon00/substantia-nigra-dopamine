@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms substantia_nigra_dopamine_reentrancy_blocked
+#print axioms substantia_nigra_dopamine_underpaid_rejected
+#print axioms substantia_nigra_dopamine_zero_owner_rejected
+#print axioms substantia_nigra_dopamine_mint_preserves_cap
+#print axioms substantia_nigra_dopamine_mint_conserves_supply_diff
+end LeanVerify
